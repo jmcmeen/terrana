@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-11-30
+
 ### Changed
 
 - The workflows use the Node 24 majors of their actions (checkout v7, setup-uv v7, cache v6,
@@ -343,7 +345,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed a SQL-injection vector in the `--table` argument for `.duckdb` sources: the table identifier is now validated and quoted before interpolation
 - Bounding-box query parameters are now range-validated (lat ∈ [-90, 90], lon ∈ [-180, 180], min ≤ max)
 
-[Unreleased]: https://github.com/jmcmeen/terrana/compare/v0.3.3...HEAD
+[Unreleased]: https://github.com/jmcmeen/terrana/compare/v0.4.1...HEAD
+[0.4.1]: https://github.com/jmcmeen/terrana/compare/v0.4.0...v0.4.1
 [0.3.3]: https://github.com/jmcmeen/terrana/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/jmcmeen/terrana/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/jmcmeen/terrana/compare/v0.3.0...v0.3.1
