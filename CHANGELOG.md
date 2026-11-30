@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The workflows use the Node 24 majors of their actions (checkout v7, setup-uv v7, cache v6,
+  upload-artifact v7, download-artifact v8), as GitHub retires Node 20 on its runners (#98).
+
 ## [0.3.3] - 2026-11-11
 
 ### Added
